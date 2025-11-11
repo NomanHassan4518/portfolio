@@ -18,8 +18,8 @@ const Home = () => {
           <span>Hi, I'm</span>
           <span className="text-[#fec544]">Noman Hassan</span>
         </h1>
-        <p className="md:mt-9 mt-5 lg:w-[65%] md:w-[90%] w-full px-3 md:px-0 md:text-center text-xl leading-9 text-gray-300 ">
-        Frontend developer specializing in React.js, passionate about crafting dynamic and user-friendly interfaces. Dedicated to optimizing performance and enhancing user experiences through innovative solutions.
+        <p className="md:mt-9 mt-5 lg:w-[65%] md:w-[90%] w-full px-3 md:px-0 md:text-center text-xl leading-0 text-gray-300 ">
+        MERN Stack Developer skilled in building dynamic, user-friendly applications using React.js, Node.js, Express, and MongoDB. Passionate about creating seamless full-stack solutions, optimizing performance, and delivering engaging user experiences
         </p>
 
         <div className="mt-12 flex items-center space-x-10 ">

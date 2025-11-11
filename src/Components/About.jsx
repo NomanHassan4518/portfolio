@@ -29,7 +29,7 @@ const About = () => {
                 <h1 className='text-[7vw] font-[900] z-[-1] absolute top-0  text-[#ffffff1a]  '>About</h1>
                 <h1 className='text-[50px] font-bold mb-5'>About Me</h1>
               </div>
-              <p className='text-lg mr-4 text-[#8e8e8e] font-semibold mt-8 text-center '>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+              <p className='text-lg mr-4 text-[#8e8e8e] font-semibold mt-8 text-center '>A small river flows by, inspiring creativity and providing the resources to bring ideas to life.</p>
               <ul className="mt-4 space-y-4">
                 <li className='flex lg:items-center items-strat'>
                   <p className='w-[150px] font-[600] text-xl '>Name:</p>

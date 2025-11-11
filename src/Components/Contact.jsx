@@ -27,11 +27,7 @@ const Contact = () => {
             name: "EMAIL ADDRESS",
             description: "malikhassanhu55@gmail.com"
         },
-        {
-            icon: <FaLinkedin />,
-            name: "Linkedin",
-            description: "https://www.linkedin.com/in/noman-hassan-36a983270/"
-        }
+        
     ]
     return (
         <section id='contact'  className='relative  mt-[7rem] lg:px-12 sm:px-2 w-full pb-12'>
@@ -52,7 +48,7 @@ const Contact = () => {
                     </div>
                 </div>
 
-                    <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 lg:my-24'>
+                    <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 lg:my-24'>
                         {
                             contact.map((item, index) => (
 
