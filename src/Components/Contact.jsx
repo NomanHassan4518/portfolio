@@ -3,7 +3,6 @@ import { useInView } from 'react-intersection-observer';
 import { BsFillSignpost2Fill } from 'react-icons/bs'
 import { IoMdCall } from 'react-icons/io'
 import { SiMinutemailer } from 'react-icons/si'
-import { FaLinkedin } from "react-icons/fa6";
 import { Link } from 'react-router-dom';
 
 const Contact = () => {
