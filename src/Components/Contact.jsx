@@ -1,16 +1,9 @@
 import React from "react";
-import { useInView } from "react-intersection-observer";
 import { BsFillSignpost2Fill } from "react-icons/bs";
 import { IoMdCall } from "react-icons/io";
 import { SiMinutemailer } from "react-icons/si";
-import { Link } from "react-router-dom";
 
 const Contact = () => {
-  const [ref, inView] = useInView({
-    triggerOnce: true, // Only trigger once when the element enters the viewport
-    threshold: 0, // Adjust this threshold as needed
-  });
-
   const contact = [
     {
       icon: <BsFillSignpost2Fill />,
@@ -65,6 +58,8 @@ const Contact = () => {
               {item.link ? (
                 <a
                   href={item.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-gray-400 hover:text-[#ffbd39] transition-colors"
                 >
                   {item.value}

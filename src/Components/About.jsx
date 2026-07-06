@@ -1,18 +1,13 @@
 import React from "react";
 import photo1 from "../photo1.png";
 import cv from "../../src/NomanHassan.pdf";
-import {
-  FaBriefcase,
-  FaMapMarkerAlt,
-  FaEnvelope,
-  FaDownload,
-} from "react-icons/fa";
+import { FaMapMarkerAlt, FaEnvelope, FaDownload } from "react-icons/fa";
 
 const About = () => {
   return (
     <section id="about" className="py-24 px-5 md:px-10 lg:px-20 bg-black">
       <div className="max-w-7xl mx-auto">
-        <div className="grid lg:grid-cols-2 gap-16 items-center items-stretch">
+        <div className="grid lg:grid-cols-2 gap-16 items-stretch">
           {/* Image Section */}
           <div className="relative">
             <div className="absolute inset-0 bg-[#ffbd39]/10 blur-3xl rounded-full"></div>
@@ -21,7 +16,7 @@ const About = () => {
               <img
                 src={photo1}
                 alt="Noman Hassan"
-                className="w-full h-[720px] object-top object-cover"
+                className="w-full h-[400px] md:h-[720px] object-top object-cover"
               />
             </div>
           </div>
