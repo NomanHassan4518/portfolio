@@ -1,78 +1,94 @@
-import React from 'react';
-import { useInView } from 'react-intersection-observer';
-import { Link } from 'react-router-dom';
-import photo1 from '../photo1.png'
-import cv from '../CV.pdf'
-
+import React from "react";
+import photo1 from "../photo1.png";
+import cv from "../../src/NomanHassan.pdf";
+import {
+  FaBriefcase,
+  FaMapMarkerAlt,
+  FaEnvelope,
+  FaDownload,
+} from "react-icons/fa";
 
 const About = () => {
-  const [ref, inView] = useInView({
-    triggerOnce: true, // Only trigger once when the element enters the viewport
-    threshold: 0.5,    // Adjust this threshold as needed
-  });
-
   return (
-    <section id='about' className='relative mt-[3rem] lg:px-12 w-full'>
-      <div className="container">
-        <div
-          ref={ref}
-          className={`item ${inView ? 'reveal' : ''}`}
-        >
+    <section id="about" className="py-24 px-5 md:px-10 lg:px-20 bg-black">
+      <div className="max-w-7xl mx-auto">
+        <div className="grid lg:grid-cols-2 gap-16 items-center items-stretch">
+          {/* Image Section */}
+          <div className="relative">
+            <div className="absolute inset-0 bg-[#ffbd39]/10 blur-3xl rounded-full"></div>
 
-          <div className="grid md:grid-cols-2 grid-cols-1 mx-4 gap-5">
-            <div className='  items-start justify-center  flex '>
-              <img src={photo1} alt="" className='h-full object-cover ' />
-            </div>
-
-            <div className='w-full h-full relative flex justify-center  flex-col'>
-              <div className='w-full flex flex-col items-center relative'>
-                <h1 className='text-[7vw] font-[900] z-[-1] absolute top-0  text-[#ffffff1a]  '>About</h1>
-                <h1 className='text-[50px] font-bold mb-5'>About Me</h1>
-              </div>
-              <p className='text-lg mr-4 text-[#8e8e8e] font-semibold mt-8 text-center '>A small river flows by, inspiring creativity and providing the resources to bring ideas to life.</p>
-              <ul className="mt-4 space-y-4">
-                <li className='flex lg:items-center items-strat'>
-                  <p className='w-[150px] font-[600] text-xl '>Name:</p>
-                  <span className='text-[#8e8e8e] font-semibold'>Noman Hassan</span>
-                </li>
-                {/* <li className='flex lg:items-center items-strat'>
-                  <p className='w-[150px] font-[600] text-xl '>Reg. No:</p>
-                  <span className='text-[#8e8e8e] font-semibold'>4518-FBAS/BSCS4/F21</span>
-                </li> */}
-            
-                <li className='flex lg:items-center items-strat'>
-                  <p className='w-[150px] font-[600] text-xl '>Address:</p>
-                  <span className='text-[#8e8e8e] font-semibold'>Islamabad</span>
-                </li>
-                <li className='flex lg:items-center items-strat'>
-                  <p className='w-[150px] font-[600] text-xl '>Zip code:</p>
-                  <span className='text-[#8e8e8e] font-semibold'>44210</span>
-                </li>
-                <li className='flex lg:items-center items-strat'>
-                  <p className='w-[150px] font-[600] text-xl '>Email:</p>
-                  <span className='text-[#8e8e8e] font-semibold'>malikhassanhu55@gmail.com</span>
-                </li>
-                <li className='flex lg:items-center items-strat'>
-                  <p className='w-[150px] font-[600] text-xl '>Phone:</p>
-                  <span className='text-[#8e8e8e] font-semibold'>+923195586305</span>
-                </li>
-                {/* <li className='flex lg:items-center items-strat '>
-                  <p className='w-[164px] font-[600] text-xl underline text-red-600 '>Group Members:</p>
-                  <span className='text-[#8e8e8e] font-semibold'>Shoaib Ahmed, Muhammad Luqman</span>
-                </li> */}
-              </ul>
-
-              <p className='text-2xl mt-6 font-semibold'><span className='text-[#ffbd39]'>8</span> Projects complete</p>
-              <div className='mt-8'>
-                <Link to={cv} target="_blank" download  className=' font-semibold  bg-[#ffbd39] py-3 px-4 uppercase  border-[1px] border-black   focus:border-blue-400 focus:border-[1px] rounded-full text-black ' >Download CV</Link>
-              </div>
+            <div className="relative h-full overflow-hidden rounded-xl border border-[#262626]">
+              <img
+                src={photo1}
+                alt="Noman Hassan"
+                className="w-full h-[720px] object-top object-cover"
+              />
             </div>
           </div>
 
+          {/* Content */}
+          <div>
+            <span className="text-[#ffbd39] uppercase tracking-[4px] font-semibold">
+              About Me
+            </span>
+
+            <h2 className="text-4xl  font-bold mt-4 mb-6">
+              Junior MERN Stack Developer
+            </h2>
+
+            <p className="text-gray-400 leading-8 text-lg">
+              I'm a passionate Junior MERN Stack Developer with hands-on
+              experience building modern web applications using React.js,
+              Next.js, Node.js, Express.js, and MongoDB.
+            </p>
+
+            {/* Info */}
+            <div className="mt-8 space-y-4">
+              <div className="flex items-center gap-3 text-gray-300">
+                <FaMapMarkerAlt size={18} />
+                <span>Lahore, Pakistan</span>
+              </div>
+
+              <div className="flex items-center gap-3 text-gray-300">
+                <FaEnvelope size={18} />
+                <span>malikhassanhu55@gmail.com</span>
+              </div>
+            </div>
+
+            {/* Stats */}
+            <div className="grid grid-cols-3 gap-4 mt-10">
+              <div className="bg-[#171717] border border-[#262626] rounded px-5 py-2 text-center">
+                <h3 className="text-3xl font-bold text-[#ffbd39]">8+</h3>
+                <p className="text-gray-400 text-sm mt-2">Projects</p>
+              </div>
+
+              <div className="bg-[#171717] border border-[#262626] rounded px-5 py-2 text-center">
+                <h3 className="text-3xl font-bold text-[#ffbd39]">1+</h3>
+                <p className="text-gray-400 text-sm mt-2">Years Learning</p>
+              </div>
+
+              <div className="bg-[#171717] border border-[#262626] rounded px-5 py-2 text-center">
+                <h3 className="text-3xl font-bold text-[#ffbd39]">3</h3>
+                <p className="text-gray-400 text-sm mt-2">Internships</p>
+              </div>
+            </div>
+
+            {/* Button */}
+            <div className="mt-10">
+              <a
+                href={cv}
+                download
+                className="inline-flex items-center gap-2 bg-[#ffbd39] text-black font-semibold px-7 py-4 rounded-full hover:scale-105 transition-all duration-300"
+              >
+                <FaDownload size={18} />
+                Download Resume
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
-  )
-}
+  );
+};
 
-export default About
+export default About;

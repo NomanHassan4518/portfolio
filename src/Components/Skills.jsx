@@ -7,14 +7,14 @@ const skillsData = [
   { name: "MongoDB", level: "75%" },
   { name: "JavaScript (ES6+)", level: "90%" },
   { name: "HTML5 & CSS3", level: "95%" },
-  { name: "Redux / Context API", level: "80%" },
+  { name: "Redux / Context API", level: "90%" },
 ];
 
 const Skills = () => {
   const [ref, inView] = useInView({ triggerOnce: true, threshold: 0 });
 
   return (
-    <section id="skills" className="relative w-full mt-20 lg:px-16">
+    <section id="skills" className="relative w-full py-24 lg:px-16">
       <div className="container relative">
         <div ref={ref} className={`item ${inView ? "reveal" : ""}`}>
           <div className="flex flex-col items-center justify-center w-full">
