@@ -20,7 +20,7 @@ const projects = [
     img: AITripPlanner,
     name: "AI Trip Planner",
     title: "Final Year Project",
-    url: "https://ai-trip-planner-alpha-seven.vercel.app/",
+    url: "https://ai-trip-planner-fyp.vercel.app/",
     tech: ["Express.js", "Node.js", "React.js", "Gemini API", "Tailwind CSS"],
   },
 
