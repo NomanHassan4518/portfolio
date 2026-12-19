@@ -13,7 +13,7 @@ const Resume = () => {
     {
       period: "Dec 2025 – Feb 2026",
       title: "MERN Stack Intern",
-      company: "TechNim360 · Rawalpindi",
+      company: "Techinn360 · Rawalpindi",
       description:
         "Contributed to the development and maintenance of MERN stack applications. Assisted in building scalable backend APIs, implementing responsive frontend components, and optimizing application performance.",
     },
