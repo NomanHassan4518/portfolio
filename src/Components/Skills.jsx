@@ -3,10 +3,10 @@ import { useInView } from "react-intersection-observer";
 
 const skillsData = [
   { name: "React.js", level: "90%" },
-  { name: "Node.js & Express", level: "85%" },
-  { name: "MongoDB", level: "75%" },
-  { name: "JavaScript (ES6+)", level: "90%" },
-  { name: "HTML5 & CSS3", level: "95%" },
+  { name: "Node.js & Express", level: "90%" },
+  { name: "MongoDB", level: "90%" },
+  { name: "JavaScript (ES6+)", level: "95%" },
+  { name: "HTML5 & CSS3", level: "100%" },
   { name: "Redux / Context API", level: "90%" },
 ];
 
