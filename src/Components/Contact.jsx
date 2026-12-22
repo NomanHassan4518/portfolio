@@ -27,7 +27,6 @@ const Contact = () => {
   const [errors, setErrors] = useState({});
   const [status, setStatus] = useState("idle");
   const [serverError, setServerError] = useState("");
-  const [loading, setLoading] = useState(false);
 
   // Handle input changes
   const handleChange = (e) => {
@@ -90,7 +89,6 @@ const Contact = () => {
       return;
     }
 
-    setLoading(true);
     setStatus("loading");
 
     try {

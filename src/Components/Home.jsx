@@ -1,6 +1,5 @@
 import { FaLinkedinIn, FaGithub } from "react-icons/fa";
 import { FiArrowUpRight } from "react-icons/fi";
-import { Link } from "react-router-dom";
 import myImage from "../Assets/Images/photo1.png";
 
 const Home = () => {

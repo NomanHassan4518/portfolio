@@ -1,14 +1,5 @@
-import React from "react";
 import { FaGithub, FaLinkedinIn } from "react-icons/fa";
-import {
-  FiArrowUpRight,
-  FiArrowUp,
-  FiGithub,
-  FiLinkedin,
-  FiMail,
-  FiCode,
-  FiHeart,
-} from "react-icons/fi";
+import { FiArrowUpRight, FiArrowUp, FiMail } from "react-icons/fi";
 import { Link } from "react-router-dom";
 
 const Footer = () => {

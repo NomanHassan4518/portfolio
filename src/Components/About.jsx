@@ -1,4 +1,4 @@
-import { FiArrowUpRight, FiDownload, FiCode } from "react-icons/fi";
+import { FiArrowUpRight, FiDownload } from "react-icons/fi";
 import { Link } from "react-scroll";
 import resumePDF from "../Assets/Files/Noman Hassan - Junior MERN Stack Developer.pdf";
 import { expertise, personalInfo } from "../Data/about";
