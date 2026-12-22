@@ -1,86 +1,96 @@
-import React from "react";
-import { FaBriefcase } from "react-icons/fa";
+import { FaBriefcase, FaBuilding } from "react-icons/fa";
+import { FiCalendar, FiMapPin } from "react-icons/fi";
+import { experiences } from "../Data/resume";
 
 const Resume = () => {
-  const experiences = [
-    {
-      period: "March 2026 – Present",
-      title: "Junior MERN Stack Developer",
-      company: "SequenX BV · Islamabad",
-      description:
-        "Develop and maintain full-stack web applications using the MERN stack. Build scalable REST APIs, create responsive and user-friendly interfaces, and collaborate with cross-functional teams to deliver efficient end-to-end solutions.",
-    },
-    {
-      period: "Dec 2025 – Feb 2026",
-      title: "MERN Stack Intern",
-      company: "Techinn360 · Rawalpindi",
-      description:
-        "Contributed to the development and maintenance of MERN stack applications. Assisted in building scalable backend APIs, implementing responsive frontend components, and optimizing application performance.",
-    },
-    {
-      period: "Oct 2025 – Nov 2025",
-      title: "MERN Stack Intern",
-      company: "Coder Matrix · Remote",
-      description:
-        "Worked on full-stack web applications using MongoDB, Express.js, React, and Node.js. Developed RESTful APIs, enhanced user interfaces, and collaborated on project improvements to ensure efficient and scalable solutions.",
-    },
-    {
-      period: "June 2023 – Sep 2023",
-      title: "React JS Intern",
-      company: "Ignite Pakistan · Lahore",
-      description:
-        "Built responsive React.js applications by creating reusable components, integrating APIs, and improving frontend performance. Focused on delivering smooth user experiences and maintaining clean, scalable code.",
-    },
-  ];
-
   return (
-    <section id="resume" className="py-24 px-5 md:px-10 lg:px-20 bg-[#0f0f0f]">
-      <div className="max-w-5xl mx-auto">
-        {/* Header */}
-        <div className="text-center mb-16">
-          <span className="text-[#ffbd39] font-semibold uppercase tracking-[4px]">
-            Experience
-          </span>
+    <section
+      id="resume"
+      className="relative overflow-hidden bg-secondary px-6 py-24 transition-colors duration-300 dark:bg-black sm:px-10 lg:px-16 xl:px-24"
+    >
+      <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-primary/10 blur-3xl" />
+      <div className="pointer-events-none absolute -right-32 bottom-20 h-72 w-72 rounded-full bg-primary/10 blur-3xl" />
 
-          <h2 className="text-4xl md:text-5xl font-bold mt-3 mb-4">
-            Professional Journey
+      <div className="relative z-10">
+        <div className="mb-16">
+          <h2 className="text-4xl font-bold tracking-tight text-primary-dark dark:text-primary-light  sm:text-5xl xl:text-6xl">
+            Work{" "}
+            <span className="text-gray-900 dark:text-white">Experience</span>
           </h2>
 
-          <p className="text-gray-400 max-w-2xl mx-auto">
-            My professional experience and internships where I developed
-            practical skills, collaborated with teams, and contributed to
-            real-world software projects.
+          <p className="mt-5 max-w-2xl text-base leading-8 text-gray-600 dark:text-gray-400">
+            My professional journey through internships and development roles,
+            where I've gained practical experience, strengthened my technical
+            skills, and contributed to real-world projects.
           </p>
         </div>
 
-        {/* Timeline */}
         <div className="relative">
-          {/* Vertical Line */}
-          <div className="absolute left-5 top-0 h-full w-[2px] bg-[#2a2a2a]" />
+          <div className="absolute bottom-8 left-[19px] top-5 w-[2px] bg-gradient-to-b from-primary via-primary/40 to-transparent sm:left-[27px]" />
 
-          <div className="space-y-10">
+          <div className="space-y-9">
             {experiences.map((item, index) => (
-              <div key={index} className="relative pl-16">
-                {/* Timeline Dot */}
-                <div className="absolute left-0 top-2 w-10 h-10 rounded-full bg-[#ffbd39] flex items-center justify-center">
-                  <FaBriefcase size={18} className="text-black" />
+              <div key={item.company} className="group relative pl-14 sm:pl-20">
+                <div
+                  className={`absolute left-0 top-7 z-10 flex h-10 w-10 items-center justify-center rounded-full border-4 border-secondary transition-all duration-300 group-hover:scale-110 dark:border-black sm:h-14 sm:w-14 ${
+                    item.current
+                      ? "bg-primary text-white shadow-lg shadow-primary/30"
+                      : "bg-[#D8D8D8] text-gray-700 group-hover:bg-primary group-hover:text-white dark:bg-[#333333] dark:text-gray-300"
+                  }`}
+                >
+                  <FaBriefcase size={18} />
                 </div>
 
-                {/* Card */}
-                <div className="bg-[#171717] border border-[#262626] rounded p-6 hover:border-[#ffbd39]/40 transition-all duration-300">
-                  <p className="text-[#ffbd39] font-semibold mb-2">
-                    {item.period}
-                  </p>
+                <div
+                  className={`relative overflow-hidden rounded-lg border bg-white/80 p-5 shadow-sm transition-all duration-300 hover:shadow-xl dark:bg-[#202020] sm:p-7 `}
+                >
+                  <div
+                    className={`absolute left-0 top-0 h-full w-[3px] ${
+                      item.current
+                        ? "bg-primary"
+                        : "bg-transparent group-hover:bg-primary"
+                    }`}
+                  />
 
-                  <h3 className="text-2xl font-bold mb-1">{item.title}</h3>
+                  <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
+                    <div className="inline-flex items-center gap-2 rounded-lg bg-primary/10 px-3 py-2 text-xs font-bold text-primary-dark dark:text-primary-light sm:text-sm">
+                      <FiCalendar size={15} />
+                      {item.period}
+                    </div>
 
-                  <p className="text-gray-400 font-medium mb-4">
-                    {item.company}
-                  </p>
+                    {item.current && (
+                      <span className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-3 py-1.5 text-xs font-bold text-primary-dark dark:text-primary-light">
+                        <span className="h-2 w-2 animate-pulse rounded-full bg-primary" />
+                        {item.status}
+                      </span>
+                    )}
+                  </div>
 
-                  <p className="text-gray-500 leading-relaxed">
+                  <h3 className="mb-3 text-xl font-bold text-gray-900 transition-colors duration-300 group-hover:text-primary-dark dark:text-white dark:group-hover:text-primary-light sm:text-2xl">
+                    {item.title}
+                  </h3>
+
+                  <div className="mb-5 flex flex-wrap items-center gap-x-5 gap-y-3">
+                    <div className="flex items-center gap-2 text-sm font-semibold text-gray-700 dark:text-gray-300">
+                      <FaBuilding className="text-primary-dark dark:text-primary-light" />
+                      {item.company}
+                    </div>
+
+                    <div className="flex items-center gap-2 text-sm text-gray-500 dark:text-gray-400">
+                      <FiMapPin className="text-primary-dark dark:text-primary-light" />
+                      {item.location}
+                    </div>
+                  </div>
+
+                  <div className="mb-5 h-px bg-gray-200 dark:bg-white/10" />
+
+                  <p className="text-sm leading-7 text-gray-600 dark:text-gray-400 sm:text-base">
                     {item.description}
                   </p>
+
+                  <span className="absolute bottom-4 right-5 text-4xl font-black text-gray-100 dark:text-white/[0.04]">
+                    0{index + 1}
+                  </span>
                 </div>
               </div>
             ))}

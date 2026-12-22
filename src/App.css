@@ -1,78 +1,49 @@
+body {
+  font-family: "Poppins", sans-serif;
+}
 
+/* Drawer Close Button */
+.ant-drawer-close {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 36px !important;
+  height: 36px !important;
+  margin: 0 !important;
+  border-radius: 10px !important;
 
-      .item {
-        opacity: 0;
-        transform: translateY(20px);
-        transition: opacity 2s, transform 0.5s;
-      }
-      
-      .item.reveal {
-        opacity: 1;
-        transform: translateY(0);
-      }
-      
-      .slick{
-        width: 100% !important;
-      }
-    
-    .slick-dots {
-      position: absolute;
-      bottom: 20px; 
-      list-style: none;
-      text-align: center;
-      padding: 0;
-      margin: 0;
-      width: 100%;
-    }
-    
-    .slick-dots li {
-      display: inline-block;
-      margin: 0 5px; 
-    }
-    
-    .slick-dots li button {
-      font-size: 0 !important; 
-      line-height: 0; 
-      width: 14px; 
-      height: 14px; 
-      background-color: #333 !important; 
-      border: 2px solid gray !important;
-      border-radius: 50%; 
-      cursor: pointer;
-      transition: background-color 0.3s ease; 
-    }
-    
-    .slick-dots li.slick-active button {
-      background-color: white !important; 
-    }
-    
-    .slide-content {
-      transition: all ease 0.2s ;
-      transform: scale(0.9);
-      /* opacity: 0; */
-    }
-    
-    .slick-slide.slick-active .slide-content {
-    /* opacity: 1; */
-    transform: scale(1);
-    }
+  background-color: rgba(52, 183, 167, 0.1) !important;
+  color: #222222 !important;
 
-  
- .ant-drawer-title{
-  font-weight: 700 !important;
-  font-size: larger !important;
-  text-align: center;
-  color: white !important;
- }
+  transition: all 0.3s ease !important;
+}
 
- .drawer{
-  background-color: black !important;
-  color: white !important;
- }
- .ant-drawer-close{
-  color: white !important;
- }
+/* Hover Effect */
+.ant-drawer-close:hover {
+  background-color: #34b7a7 !important;
+  color: #ffffff !important;
+  transform: rotate(90deg);
+}
 
- .ant-drawer-header{
-  border-bottom: 2px solid yellow !important;
- }
+/* Close Icon */
+.ant-drawer-close .anticon {
+  font-size: 16px !important;
+}
+
+html.dark .ant-drawer-close {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  color: #ffffff !important;
+}
+
+.ant-drawer-header {
+  border-bottom: 2px solid rgba(0, 0, 0, 0.226) !important;
+}
+
+/* Active Navbar Link */
+.active {
+  color: #34b7a7 !important;
+}
+
+.active::after {
+  transform: scaleX(1) !important;
+}

@@ -14,38 +14,22 @@ function App() {
     <>
       <BrowserRouter>
         <Navbar />
-
+        <Home />
+        <About />
+        <Resume />
+        <Skills />
         <div>
-          <Home />
+          <Projects />
         </div>
 
         <div>
-          <About />
+          <Contact />
         </div>
 
         <div>
-          <Resume />
+          <Footer />
         </div>
-
-        <div>
-          <Skills/>
-        </div>
-
-        <div>
-          <Projects/>
-        </div>
-
-
-       <div>
-        <Contact/>
-       </div>
-
-       <div>
-        <Footer/>
-       </div>
       </BrowserRouter>
-
-
     </>
   );
 }

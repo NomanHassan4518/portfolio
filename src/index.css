@@ -1,16 +1,13 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-@layer{
-    html {
-        scroll-behavior: smooth;
-        width: 100%;
-        background-color: black;
-        color: white;
-      }
 
-      .title{
-        font-family: "Agbalumo";
-        font-weight: 900;
-      }
+@theme {
+  --color-primary: #34B7A7;
+  --color-primary-light: #5DC5B9;
+  --color-primary-dark: #268A7E;
+
+  --color-secondary: #E9E8E6;
+  --color-secondary-light: #FFFFFF;
+  --color-secondary-dark: #1B1B1B;
 }
