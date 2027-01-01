@@ -1,6 +1,5 @@
 import { FaLinkedinIn, FaGithub } from "react-icons/fa";
 import { FiArrowUpRight } from "react-icons/fi";
-import myImage from "../Assets/Images/photo1.png";
 import { useTranslation } from "react-i18next";
 
 const Home = () => {
@@ -85,22 +84,15 @@ const Home = () => {
 
           <figure className="relative z-10 grid h-full min-w-0 place-items-center overflow-hidden [clip-path:url(#nova-responsive-photo-blob)] md:grid-rows-[minmax(0,1fr)] md:[&>picture]:block md:[&>picture]:h-full md:[&>picture]:min-h-0 md:[&>picture]:w-full md:[&>picture>img]:w-full border border-black/10 bg-primary dark:bg-primary-dark shadow-lg shadow-black/5 md:shadow-none">
             <picture>
-              <source
-                srcSet={myImage}
-                sizes="(max-width: 900px) 100vw, 900px"
-                type="image/avif"
-              />
-
               <img
-                src={myImage}
+                src="/noman-hassan-profile.png"
                 alt={t("hero.imageAlt")}
                 className="block h-full min-h-0 w-full object-cover object-center md:object-[center_35%] lg:object-cover"
                 loading="eager"
                 decoding="async"
-                fetchPriority="auto"
-                width="900"
-                height="1125"
-                sizes="(max-width: 900px) 100vw, 900px"
+                fetchpriority="high"
+                width="441"
+                height="566"
               />
             </picture>
           </figure>

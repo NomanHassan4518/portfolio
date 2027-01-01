@@ -22,12 +22,12 @@
   },
 
   "hero": {
-    "specialization": "MERN STACK DEVELOPMENT / FRONTEND / BACKEND",
+    "specialization": "JUNIOR MERN STACK DEVELOPER / FRONTEND / BACKEND",
     "intro": "Hi, I'm",
     "name": "Noman Hassan.",
     "heading": "I build modern",
     "headingHighlight": "web experiences.",
-    "description": "I'm a passionate Junior MERN Stack Developer focused on building responsive, user-friendly, and dynamic web applications. I turn ideas into functional digital solutions using modern frontend and backend technologies.",
+    "description": "I'm a Junior MERN Stack Developer in Lahore, Pakistan, building responsive modern web applications with React.js, Next.js, Node.js, Express.js, MongoDB, and JavaScript.",
     "linkedin": "LinkedIn",
     "github": "GitHub",
     "imageAlt": "Noman Hassan - MERN Stack Developer"
@@ -36,10 +36,10 @@
   "about": {
     "title": "About",
     "titleHighlight": "Me",
-    "subtitle": "A passionate developer who enjoys turning creative ideas into meaningful digital experiences through modern web technologies.",
+    "subtitle": "Learn about Noman Hassan, a Lahore-based Junior MERN Stack Developer, his skills, experience, and selected web projects.",
     "sectionHeading": "Building Digital Experiences",
     "sectionHeadingHighlight": "That Make a Difference.",
-    "description": "I'm Noman Hassan, a Junior MERN Stack Developer passionate about building modern, responsive web applications that turn ideas into functional digital products. Specializing in React and full-stack JavaScript, I craft clean, maintainable code across dynamic frontends, REST APIs, and database-driven solutions to deliver seamless user experiences.",
+    "description": "I'm Noman Hassan, a Junior MERN Stack Developer based in Lahore, Pakistan. I specialize in React.js, Next.js, Node.js, Express.js, MongoDB, and JavaScript, building modern web applications from responsive frontend interfaces to database-backed APIs.",
     "personalInformation": "Personal Information",
     "downloadCV": "Download CV",
     "contactMe": "Contact Me",
@@ -90,7 +90,7 @@
   "resume": {
     "title": "Work",
     "titleHighlight": "Experience",
-    "subtitle": "My professional journey through internships and development roles, where I've gained practical experience, strengthened my technical skills, and contributed to real-world projects.",
+    "subtitle": "Noman Hassan's professional experience includes MERN Stack development and React.js internships, with hands-on work building responsive interfaces, REST APIs, and full-stack web applications.",
     "currentPosition": "Current Position",
     "experiences": {
       "sequenx": {
@@ -192,10 +192,10 @@
   "projects": {
     "title": "Featured",
     "titleHighlight": "Projects",
-    "description": "A selection of projects where I have transformed ideas into functional, responsive, and user-focused web applications using modern web technologies.",
+    "description": "Selected projects by Noman Hassan, showcasing responsive, user-focused web applications built with the MERN stack and modern JavaScript technologies.",
     "technologiesUsed": "Technologies Used",
     "explore": "Explore Project",
-    "previewAlt": "{{name}} preview",
+    "previewAlt": "Screenshot of the {{name}} project",
     "items": {
       "amara": {
         "title": "Multi-Tenant E-Commerce Platform",
@@ -223,7 +223,7 @@
   "contact": {
     "title": "Let's Work",
     "titleHighlight": "Together.",
-    "description": "Have a project in mind, a job opportunity, or just want to connect? I'd love to hear from you. Let's discuss how we can create something amazing together.",
+    "description": "Contact Noman Hassan in Lahore, Pakistan, about a web development project, job opportunity, or collaboration. Let's discuss how we can build a modern web application together.",
     "information": "Contact Information",
     "heading": "Let's start a conversation.",
     "intro": "I'm always interested in discussing new projects, creative ideas, and opportunities to be part of something meaningful.",

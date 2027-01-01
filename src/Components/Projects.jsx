@@ -59,7 +59,10 @@ const Projects = () => {
                 <img
                   src={project.image}
                   alt={t("projects.previewAlt", { name: project.name })}
+                  width={project.imageWidth}
+                  height={project.imageHeight}
                   loading="lazy"
+                  decoding="async"
                   className="h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
                 />
 
@@ -106,15 +109,12 @@ const Projects = () => {
                   ))}
                 </div>
                 <div className="mt-6 border-t border-black/5 pt-4 dark:border-white/10">
-                  <a
-                    href={project.live}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                  <span
                     className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-white bg-primary-dark hover:bg-slate-900 dark:hover:bg-white dark:hover:text-black px-4 py-2 rounded transition-all duration-300 hover:gap-3 "
                   >
                     {t("projects.explore")}
                     <FiArrowUpRight size={16} />
-                  </a>
+                  </span>
                 </div>
               </div>
             </a>

@@ -73,10 +73,7 @@ const Navbar = () => {
   const [activeSection, setActiveSection] = useState("home");
   const [isDark, setIsDark] = useState(() => {
     const savedTheme = localStorage.getItem("theme");
-    if (savedTheme) {
-      return savedTheme === "light";
-    }
-    return window.matchMedia("(prefers-color-scheme: dark)").matches;
+    return savedTheme !== "light";
   });
 
   useEffect(() => {

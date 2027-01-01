@@ -2,34 +2,140 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/logo-light.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
+    <meta name="theme-color" content="#111111" />
+    <meta name="author" content="Noman Hassan" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta
+      name="description"
+      content="Portfolio of Noman Hassan, a Lahore-based Junior MERN Stack Developer specializing in React.js, Next.js, Node.js, Express.js, and MongoDB."
+    />
+    <link rel="canonical" href="https://nomanhassan.vercel.app/" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="%PUBLIC_URL%/noman-hassan-icon.png"
+    />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/noman-hassan-icon.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Noman Hassan Portfolio" />
+    <meta
+      property="og:title"
+      content="Noman Hassan | Junior MERN Stack Developer"
+    />
+    <meta
+      property="og:description"
+      content="Explore the portfolio of Noman Hassan, a Lahore-based Junior MERN Stack Developer building modern web applications with React.js, Next.js, Node.js, Express.js, and MongoDB."
+    />
+    <meta property="og:url" content="https://nomanhassan.vercel.app/" />
+    <meta property="og:locale" content="en_PK" />
+    <meta
+      property="og:image"
+      content="https://nomanhassan.vercel.app/og-noman-hassan.png"
+    />
+    <meta
+      property="og:image:secure_url"
+      content="https://nomanhassan.vercel.app/og-noman-hassan.png"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Noman Hassan, Junior MERN Stack Developer in Lahore, Pakistan"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Noman Hassan | Junior MERN Stack Developer"
+    />
+    <meta
+      name="twitter:description"
+      content="Portfolio of Noman Hassan, a Lahore-based Junior MERN Stack Developer specializing in modern web application development."
+    />
+    <meta
+      name="twitter:image"
+      content="https://nomanhassan.vercel.app/og-noman-hassan.png"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Noman Hassan, Junior MERN Stack Developer in Lahore, Pakistan"
+    />
     <script>
       (function () {
         try {
           var theme = localStorage.getItem("theme");
-          var useDark =
-            theme === "dark" ||
-            (!theme &&
-              window.matchMedia("(prefers-color-scheme: dark)").matches);
+          var useDark = theme !== "light";
           document.documentElement.classList.toggle("dark", useDark);
         } catch (error) {}
       })();
     </script>
-    <meta
-      name="description"
-      content="Web site created using create-react-app"
-    />
     <!-- <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" /> -->
     <!--
       manifest.json provides metadata used when your web app is installed on a
       user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
     -->
     <!-- <link rel="manifest" href="%PUBLIC_URL%/manifest.json" /> -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Agbalumo&display=swap" rel="stylesheet">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://nomanhassan.vercel.app/#website",
+            "url": "https://nomanhassan.vercel.app/",
+            "name": "Noman Hassan Portfolio",
+            "description": "Official portfolio of Noman Hassan, a Junior MERN Stack Developer in Lahore, Pakistan.",
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://nomanhassan.vercel.app/#person"
+            }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://nomanhassan.vercel.app/#profilepage",
+            "url": "https://nomanhassan.vercel.app/",
+            "name": "Noman Hassan | Junior MERN Stack Developer",
+            "isPartOf": {
+              "@id": "https://nomanhassan.vercel.app/#website"
+            },
+            "mainEntity": {
+              "@id": "https://nomanhassan.vercel.app/#person"
+            },
+            "inLanguage": "en"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://nomanhassan.vercel.app/#person",
+            "name": "Noman Hassan",
+            "url": "https://nomanhassan.vercel.app/",
+            "image": "https://nomanhassan.vercel.app/noman-hassan-profile.png",
+            "jobTitle": "Junior MERN Stack Developer",
+            "description": "Noman Hassan is a MERN Stack Developer specializing in React.js, Next.js, Node.js, Express.js, MongoDB, JavaScript, and modern web application development.",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Lahore",
+              "addressCountry": "PK"
+            },
+            "knowsAbout": [
+              "MERN stack development",
+              "React.js",
+              "Next.js",
+              "Node.js",
+              "Express.js",
+              "MongoDB",
+              "JavaScript",
+              "Web application development"
+            ],
+            "sameAs": [
+              "https://github.com/NomanHassan4518",
+              "https://www.linkedin.com/in/noman-hassan-36a983270/"
+            ]
+          }
+        ]
+      }
+    </script>
     <!--
       Notice the use of %PUBLIC_URL% in the tags above.
       It will be replaced with the URL of the `public` folder during the build.
@@ -39,10 +145,16 @@
       work correctly both with client-side routing and a non-root public URL.
       Learn how to configure a non-root public URL by running `npm run build`.
     -->
-    <title>Noman Hassan</title>
+    <title>Noman Hassan | Junior MERN Stack Developer</title>
   </head>
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <noscript>
+      <p>
+        Noman Hassan is a Junior MERN Stack Developer in Lahore, Pakistan,
+        specializing in React.js, Next.js, Node.js, Express.js, and MongoDB.
+        Enable JavaScript to explore the interactive portfolio.
+      </p>
+    </noscript>
     <div id="root"></div>
     <!--
       This HTML file is a template.

@@ -3,9 +3,9 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
-import "@fontsource/poppins"; // Defaults to weight 400
-import "@fontsource/poppins/500.css";
-import "@fontsource/poppins/700.css";
+import "@fontsource/poppins/latin-400.css";
+import "@fontsource/poppins/latin-500.css";
+import "@fontsource/poppins/latin-700.css";
 import "./i18n"
 
 
