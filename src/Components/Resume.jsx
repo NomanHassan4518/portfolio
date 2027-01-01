@@ -1,8 +1,10 @@
 import { FaBriefcase, FaBuilding } from "react-icons/fa";
 import { FiCalendar, FiMapPin } from "react-icons/fi";
 import { experiences } from "../Data/resume";
+import { useTranslation } from "react-i18next";
 
 const Resume = () => {
+  const { t } = useTranslation();
   return (
     <section
       id="resume"
@@ -11,14 +13,14 @@ const Resume = () => {
       <div className="relative z-10">
         <div className="mb-16">
           <h2 className="text-4xl font-bold tracking-tight text-primary-dark dark:text-primary-light  sm:text-5xl xl:text-6xl">
-            Work{" "}
-            <span className="text-gray-900 dark:text-white">Experience</span>
+            {t("resume.title")}{" "}
+            <span className="text-gray-900 dark:text-white">
+              {t("resume.titleHighlight")}
+            </span>
           </h2>
 
           <p className="mt-5 max-w-2xl text-base leading-8 text-gray-600 dark:text-gray-400">
-            My professional journey through internships and development roles,
-            where I've gained practical experience, strengthened my technical
-            skills, and contributed to real-world projects.
+            {t("resume.subtitle")}
           </p>
         </div>
 
@@ -52,37 +54,37 @@ const Resume = () => {
                   <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
                     <div className="inline-flex items-center gap-2 rounded-lg bg-primary/10 px-3 py-2 text-xs font-bold text-primary-dark dark:text-primary-light sm:text-sm">
                       <FiCalendar size={15} />
-                      {item.period}
+                     {t(`resume.experiences.${item.key}.period`)}
                     </div>
 
                     {item.current && (
                       <span className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-3 py-1.5 text-xs font-bold text-primary-dark dark:text-primary-light">
                         <span className="h-2 w-2 animate-pulse rounded-full bg-primary" />
-                        {item.status}
+                        {t("resume.currentPosition")}
                       </span>
                     )}
                   </div>
 
                   <h3 className="mb-3 text-xl font-bold text-gray-900 transition-colors duration-300 group-hover:text-primary-dark dark:text-white dark:group-hover:text-primary-light sm:text-2xl">
-                    {item.title}
+                   {t(`resume.experiences.${item.key}.title`)}
                   </h3>
 
                   <div className="mb-5 flex flex-wrap items-center gap-x-5 gap-y-3">
                     <div className="flex items-center gap-2 text-sm font-semibold text-gray-700 dark:text-gray-300">
                       <FaBuilding className="text-primary-dark dark:text-primary-light" />
-                      {item.company}
+                   {t(`resume.experiences.${item.key}.company`)}
                     </div>
 
                     <div className="flex items-center gap-2 text-sm text-gray-500 dark:text-gray-400">
                       <FiMapPin className="text-primary-dark dark:text-primary-light" />
-                      {item.location}
+                      {t(`resume.experiences.${item.key}.location`)}
                     </div>
                   </div>
 
                   <div className="mb-5 h-px bg-gray-200 dark:bg-white/10" />
 
                   <p className="text-sm leading-7 text-gray-600 dark:text-gray-400 sm:text-base">
-                    {item.description}
+                    {t(`resume.experiences.${item.key}.description`)}
                   </p>
 
                   <span className="absolute bottom-4 right-5 text-4xl font-black text-gray-100 dark:text-white/[0.04]">

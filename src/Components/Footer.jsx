@@ -1,16 +1,18 @@
 import { FaGithub, FaLinkedinIn } from "react-icons/fa";
 import { FiArrowUpRight, FiArrowUp, FiMail } from "react-icons/fi";
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 
 const Footer = () => {
+  const { t } = useTranslation();
   const currentYear = new Date().getFullYear();
 
   const navigation = [
-    { name: "Home", link: "#home" },
-    { name: "About", link: "#about" },
-    { name: "Skills", link: "#skills" },
-    { name: "Projects", link: "#project" },
-    { name: "Contact", link: "#contact" },
+    { name: t("footer.links.home"), link: "#home" },
+    { name: t("footer.links.about"), link: "#about" },
+    { name: t("footer.links.skills"), link: "#skills" },
+    { name: t("footer.links.projects"), link: "#project" },
+    { name: t("footer.links.contact"), link: "#contact" },
   ];
 
   const socialLinks = [
@@ -55,15 +57,13 @@ const Footer = () => {
                 </h2>
 
                 <p className="mt-0.5 text-[10px] font-semibold uppercase tracking-[2px] text-gray-500 dark:text-gray-400">
-                  Junior MERN Stack Developer
+                  {t("footer.role")}
                 </p>
               </div>
             </Link>
 
             <p className="mt-6 max-w-sm text-sm leading-7 text-gray-600 dark:text-gray-400">
-              Building modern, responsive, and scalable web applications with a
-              passion for clean code, great user experiences, and innovative
-              solutions.
+              {t("footer.description")}
             </p>
 
             <div className="mt-7 inline-flex items-center gap-3 rounded-full border border-primary/20 bg-primary/5 px-4 py-2.5">
@@ -73,14 +73,14 @@ const Footer = () => {
               </span>
 
               <span className="text-xs font-semibold text-gray-700 dark:text-gray-300">
-                Open to Opportunities
+                {t("footer.available")}
               </span>
             </div>
           </div>
 
           <div>
             <h3 className="mb-7 text-sm font-bold uppercase tracking-[2px]">
-              Quick Links
+              {t("footer.quickLinks")}
             </h3>
 
             <ul className="space-y-4">
@@ -100,19 +100,18 @@ const Footer = () => {
 
           <div>
             <h3 className="mb-7 text-sm font-bold uppercase tracking-[2px]">
-              Let's Connect
+              {t("footer.connect")}
             </h3>
 
             <p className="mb-6 max-w-xs text-sm leading-7 text-gray-600 dark:text-gray-400">
-              Have a project or opportunity in mind? Feel free to reach out. I'd
-              love to hear from you.
+              {t("footer.connectDescription")}
             </p>
 
             <a
               href="#contact"
               className="group inline-flex items-center gap-3 rounded-lg bg-primary-dark px-5 py-3 text-xs font-bold uppercase tracking-wider text-white transition-all duration-300 hover:gap-5 hover:bg-primary dark:bg-primary dark:text-gray-950 dark:hover:bg-primary-light"
             >
-              Get In Touch
+              {t("footer.getInTouch")}
               <FiArrowUpRight size={16} />
             </a>
 
@@ -142,11 +141,11 @@ const Footer = () => {
             <span className="font-semibold text-gray-800 dark:text-gray-200">
               Noman Hassan
             </span>
-            . All rights reserved.
+            . {t("footer.rights")}
           </p>
 
           <p className="flex items-center gap-1.5 text-xs text-gray-500 dark:text-gray-400">
-            Built with
+            {t("footer.builtWith")}
             <span className="font-semibold text-gray-700 dark:text-gray-300">
               React.js
             </span>
@@ -154,8 +153,8 @@ const Footer = () => {
 
           <button
             onClick={scrollToTop}
-            aria-label="Back to top"
-            title="Back to top"
+            aria-label={t("footer.backToTop")}
+            title={t("footer.backToTop")}
             className="group flex h-10 w-10 items-center justify-center rounded-lg border border-gray-200 bg-gray-50 text-gray-700 transition-all duration-300 hover:-translate-y-1 hover:border-primary hover:bg-primary hover:text-white dark:border-white/10 dark:bg-[#202020] dark:text-gray-300 dark:hover:border-primary dark:hover:bg-primary dark:hover:text-white"
           >
             <FiArrowUp

@@ -5,12 +5,16 @@ import { FiSun, FiMoon } from "react-icons/fi";
 import logoLight from "../Assets/Images/logo-light.png";
 import logoDark from "../Assets/Images/logo-dark.png";
 import { navItem } from "../Data/navigation";
+import LanguageSwitcher from "./LanguageSwitcher";
+import { useTranslation } from "react-i18next";
 
 const ThemeToggle = ({ isDark, setIsDark, mobile = false }) => {
+  const { t } = useTranslation();
+
   return (
     <div
       className={`
-        flex items-center gap-1 rounded-full
+      flex items-center gap-1 rounded-full
         border border-gray-200/80
         bg-white/80 p-1
         shadow-sm backdrop-blur-md
@@ -20,8 +24,8 @@ const ThemeToggle = ({ isDark, setIsDark, mobile = false }) => {
     >
       <button
         onClick={() => setIsDark(false)}
-        aria-label="Switch to light theme"
-        title="Light Theme"
+        aria-label={t("theme.switchLight")}
+        title={t("theme.switchLight")}
         className={`
           flex items-center justify-center gap-2
           rounded-full transition-all duration-300
@@ -34,13 +38,15 @@ const ThemeToggle = ({ isDark, setIsDark, mobile = false }) => {
         `}
       >
         <FiSun size={18} />
-        {mobile && <span className="text-sm font-semibold">Light</span>}
+        {mobile && (
+          <span className="text-sm font-semibold">{t("theme.light")}</span>
+        )}
       </button>
 
       <button
         onClick={() => setIsDark(true)}
-        aria-label="Switch to dark theme"
-        title="Dark Theme"
+        aria-label={t("theme.switchDark")}
+        title={t("theme.switchDark")}
         className={`
           flex items-center justify-center gap-2
           rounded-full transition-all duration-300
@@ -53,13 +59,16 @@ const ThemeToggle = ({ isDark, setIsDark, mobile = false }) => {
         `}
       >
         <FiMoon size={18} />
-        {mobile && <span className="text-sm font-semibold">Dark</span>}
+        {mobile && (
+          <span className="text-sm font-semibold">{t("theme.dark")}</span>
+        )}
       </button>
     </div>
   );
 };
 
 const Navbar = () => {
+  const { t } = useTranslation();
   const [isOpen, setIsOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("home");
   const [isDark, setIsDark] = useState(() => {
@@ -125,7 +134,7 @@ const Navbar = () => {
           >
             <img
               src={isDark ? logoDark : logoLight}
-              alt="Logo"
+              alt={t("navbar.logoAlt")}
               className="w-24"
             />
           </Link>
@@ -145,14 +154,10 @@ const Navbar = () => {
                     onSetActive={() => setActiveSection(item.url)}
                     className={`
           ${navLinkClass}
-          ${
-            activeSection === item.url
-              ? "!text-primary after:scale-x-100"
-              : ""
-          }
+          ${activeSection === item.url ? "!text-primary after:scale-x-100" : ""}
         `}
                   >
-                    {item.name}
+                    {t(`navItems.${item.key}`)}
                   </Link>
                 </li>
               ))}
@@ -160,14 +165,18 @@ const Navbar = () => {
           </nav>
         </div>
 
-        <div className="hidden lg:flex items-center ml-4">
-          <ThemeToggle isDark={isDark} setIsDark={setIsDark} />
+        <div className="flex items-center gap-4 ml-4">
+          <LanguageSwitcher />
+
+          <div className="hidden lg:block">
+            <ThemeToggle isDark={isDark} setIsDark={setIsDark} />
+          </div>
         </div>
 
         <div className="block lg:hidden">
           <button
             onClick={drawerOpen}
-            aria-label="Open navigation menu"
+            aria-label={t("navbar.openMenu")}
             className="
                      flex h-11 w-11 items-center
                      justify-center rounded-xl
@@ -198,7 +207,7 @@ const Navbar = () => {
             <div className="flex items-center ml-12">
               <img
                 src={isDark ? logoDark : logoLight}
-                alt="Noman Logo"
+                alt={t("navbar.logoAlt")}
                 className="w-24"
               />
             </div>
@@ -227,15 +236,15 @@ const Navbar = () => {
           <div className="flex h-full flex-col">
             <div className="mb-8 px-2">
               <p className="text-xs font-bold uppercase tracking-[2px] text-[#34B7A7]">
-                Welcome
+                {t("drawer.welcome")}
               </p>
 
               <h3 className="mt-2 text-xl font-bold text-[#222222] dark:text-white">
-                Explore My Portfolio
+                {t("drawer.title")}
               </h3>
 
               <p className="mt-1 text-sm text-gray-500">
-                Discover my work, skills and experience.
+                {t("drawer.description")}
               </p>
 
               <div className="mt-4 h-[3px] w-12 rounded-full bg-primary" />
@@ -243,7 +252,7 @@ const Navbar = () => {
 
             <nav>
               <p className="mb-3 px-3 text-[11px] font-bold uppercase tracking-[2px] text-gray-400">
-                Menu
+                {t("drawer.menu")}
               </p>
 
               <ul className="space-y-2">
@@ -273,7 +282,7 @@ const Navbar = () => {
                         <span className="text-xs font-bold text-gray-400 transition-colors group-hover:text-[#34B7A7]">
                           0{index + 1}
                         </span>
-                        <span>{item.name}</span>
+                        <span>{t(`navItems.${item.key}`)}</span>
                       </div>
 
                       <span className="text-gray-400 transition-all duration-300 group-hover:translate-x-1 group-hover:text-[#34B7A7]">
@@ -285,9 +294,9 @@ const Navbar = () => {
               </ul>
             </nav>
 
-            <div className="mt-auto border-t border-black/10 pt-6 dark:border-white/10 pb-10">
+            <div className="border-t border-black/10 pt-6 mt-2 dark:border-white/10 pb-10">
               <p className="mb-3 px-2 text-[11px] font-bold uppercase tracking-[2px] text-gray-400">
-                Appearance
+                {t("drawer.appearance")}
               </p>
 
               <ThemeToggle
