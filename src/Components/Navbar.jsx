@@ -105,7 +105,7 @@ const Navbar = () => {
       className="
          sticky top-0 left-0 z-50 w-full
          h-[76px] bg-secondary dark:bg-black transition-all duration-300
-         border-b border-gray-600
+         border-b dark:border-gray-600 border-gray-300
          shadow-lg dark:shadow-white/5"
     >
       <div
