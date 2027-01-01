@@ -6,6 +6,7 @@ import zoki from "../Assets/Images/zooki.jpg"
 
 export const projects = [
   {
+    key: "amara",
     number: "01",
     name: "Amara Collection",
     title: "Multi-Tenant E-Commerce Platform",
@@ -32,6 +33,7 @@ export const projects = [
     featured: true,
   },
   {
+    key: "trip",
     number: "02",
     name: "AI Trip Planner",
     title: "AI-Powered Travel Application",
@@ -57,6 +59,7 @@ export const projects = [
     featured: true,
   },
   {
+    key: "books",
     number: "03",
     name: "The Books Platform",
     title: "MERN Stack Application",
@@ -74,6 +77,7 @@ export const projects = [
     live: "https://booksplatform-shpg.vercel.app/",
   },
   {
+    key: "clearsky",
     number: "04",
     name: "ClearSky",
     title: "Weather Application",
@@ -85,6 +89,7 @@ export const projects = [
     live: "https://weatherapp-neon-pi.vercel.app/",
   },
   {
+    key: "zooki",
     number: "05",
     name: "Zooki Product",
     title: "Product Landing Page",

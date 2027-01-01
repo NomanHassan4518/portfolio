@@ -1,0 +1,298 @@
+{
+  "navItems": {
+    "home": "Home",
+    "about": "About",
+    "resume": "Resume",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "drawer": {
+    "welcome": "Welcome",
+    "title": "Explore My Portfolio",
+    "description": "Discover my work, skills and experience.",
+    "menu": "Menu",
+    "appearance": "Appearance"
+  },
+  "theme": {
+    "dark": "Dark",
+    "light": "Light",
+    "switchLight": "Switch to light theme",
+    "switchDark": "Switch to dark theme"
+  },
+
+  "hero": {
+    "specialization": "MERN STACK DEVELOPMENT / FRONTEND / BACKEND",
+    "intro": "Hi, I'm",
+    "name": "Noman Hassan.",
+    "heading": "I build modern",
+    "headingHighlight": "web experiences.",
+    "description": "I'm a passionate Junior MERN Stack Developer focused on building responsive, user-friendly, and dynamic web applications. I turn ideas into functional digital solutions using modern frontend and backend technologies.",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "imageAlt": "Noman Hassan - MERN Stack Developer"
+  },
+
+  "about": {
+    "title": "About",
+    "titleHighlight": "Me",
+    "subtitle": "A passionate developer who enjoys turning creative ideas into meaningful digital experiences through modern web technologies.",
+    "sectionHeading": "Building Digital Experiences",
+    "sectionHeadingHighlight": "That Make a Difference.",
+    "description": "I'm Noman Hassan, a Junior MERN Stack Developer passionate about building modern, responsive web applications that turn ideas into functional digital products. Specializing in React and full-stack JavaScript, I craft clean, maintainable code across dynamic frontends, REST APIs, and database-driven solutions to deliver seamless user experiences.",
+    "personalInformation": "Personal Information",
+    "downloadCV": "Download CV",
+    "contactMe": "Contact Me",
+    "whatIDo": "WHAT I DO",
+    "myExpertise": "My Expertise",
+    "personalInfo": {
+      "name": {
+        "label": "Name",
+        "value": "Noman Hassan"
+      },
+      "profession": {
+        "label": "Profession",
+        "value": "Junior MERN Stack Developer"
+      },
+      "experience": {
+        "label": "Experience",
+        "value": "1+ Year"
+      },
+      "location": {
+        "label": "Location",
+        "value": "Lahore, Pakistan"
+      },
+      "email": {
+        "label": "Email",
+        "value": "malikhassanhu55@gmail.com"
+      },
+      "phone": {
+        "label": "Phone",
+        "value": "+92 319 5586305"
+      }
+    },
+    "expertise": {
+      "frontend": {
+        "title": "Frontend Development",
+        "description": "Building responsive, accessible and interactive user interfaces using React.js, Next.js, MUI and Tailwind CSS."
+      },
+      "backend": {
+        "title": "Backend Development",
+        "description": "Developing RESTful APIs, server-side applications and database solutions using Node.js, Express.js and MongoDB."
+      },
+      "fullStack": {
+        "title": "Full Stack Solutions",
+        "description": "Combining frontend and backend technologies to build complete, scalable web applications."
+      }
+    }
+  },
+
+  "resume": {
+    "title": "Work",
+    "titleHighlight": "Experience",
+    "subtitle": "My professional journey through internships and development roles, where I've gained practical experience, strengthened my technical skills, and contributed to real-world projects.",
+    "currentPosition": "Current Position",
+    "experiences": {
+      "sequenx": {
+        "period": "March 2026 – Present",
+        "status": "Current Position",
+        "title": "Junior MERN Stack Developer",
+        "company": "SequenX BV",
+        "location": "Islamabad",
+        "description": "Develop and maintain full-stack web applications using the MERN stack. Build scalable REST APIs, create responsive and user-friendly interfaces, and collaborate with cross-functional teams to deliver efficient end-to-end solutions."
+      },
+      "techinn360": {
+        "period": "December 2025 – February 2026",
+        "title": "MERN Stack Intern",
+        "company": "Techinn360",
+        "location": "Rawalpindi",
+        "description": "Contributed to the development and maintenance of MERN stack applications. Assisted in building scalable backend APIs, implementing responsive frontend components, and optimizing application performance."
+      },
+      "coder-matrix": {
+        "period": "October 2025 – November 2025",
+        "title": "MERN Stack Intern",
+        "company": "Coder Matrix",
+        "location": "Remote",
+        "description": "Worked on full-stack web applications using MongoDB, Express.js, React, and Node.js. Developed RESTful APIs, enhanced user interfaces, and collaborated on project improvements to ensure efficient and scalable solutions."
+      },
+      "ignite": {
+        "period": "June 2023 – September 2023",
+        "title": "React JS Intern",
+        "company": "Ignite Pakistan",
+        "location": "Lahore",
+        "description": "Built responsive React.js applications by creating reusable components, integrating APIs, and improving frontend performance. Focused on delivering smooth user experiences and maintaining clean, scalable code."
+      }
+    }
+  },
+
+  "skills": {
+    "title": "My",
+    "highlight": "Skills",
+    "subtitle": "& Stack",
+    "description": "Building end-to-end full-stack web applications with the MERN ecosystem, focusing on clean architecture, responsive UI, and secure APIs.",
+    "categories": {
+      "all": "All",
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "database": "Database",
+      "languages": "Languages"
+    },
+    "skills": {
+      "reactNext": {
+        "name": "React.js & Next.js",
+        "description": "Component-driven applications, custom hooks, SSR/SSG, and optimized client-side rendering."
+      },
+      "nodeExpress": {
+        "name": "Node.js & Express.js",
+        "description": "RESTful API development, custom middleware, JWT authentication, and server-side logic."
+      },
+      "mongoMongoose": {
+        "name": "MongoDB & Mongoose",
+        "description": "NoSQL database management, schema design, CRUD operations, and data modeling."
+      },
+      "jsTypeScript": {
+        "name": "JavaScript & TypeScript",
+        "description": "Modern ES6+ syntax, asynchronous programming, type safety, and modular code."
+      },
+      "tailwindUi": {
+        "name": "Tailwind CSS & UI Libraries",
+        "description": "Responsive layouts, dark mode theming, and reusable interface components."
+      },
+      "stateManagement": {
+        "name": "State Management",
+        "description": "Managing application state and maintaining predictable data flow."
+      }
+    },
+    "techStack": {
+      "title": "Technologies & Tools I Work With",
+      "description": "Tools and technologies I use to build modern web applications.",
+      "items": {
+        "mongodb": "MongoDB",
+        "express": "Express.js",
+        "react": "React.js",
+        "node": "Node.js",
+        "javascript": "JavaScript",
+        "typescript": "TypeScript",
+        "next": "Next.js",
+        "tailwind": "Tailwind CSS",
+        "mui": "Material UI",
+        "redux": "Redux Toolkit",
+        "zustand": "Zustand",
+        "mongoose": "Mongoose",
+        "rest": "REST APIs",
+        "jwt": "JWT Auth",
+        "html": "HTML5",
+        "css": "CSS3",
+        "git": "Git & GitHub",
+        "responsive": "Responsive Design"
+      }
+    }
+  },
+
+  "projects": {
+    "title": "Featured",
+    "titleHighlight": "Projects",
+    "description": "A selection of projects where I have transformed ideas into functional, responsive, and user-focused web applications using modern web technologies.",
+    "technologiesUsed": "Technologies Used",
+    "explore": "Explore Project",
+    "previewAlt": "{{name}} preview",
+    "items": {
+      "amara": {
+        "title": "Multi-Tenant E-Commerce Platform",
+        "description": "A scalable multi-tenant e-commerce platform that allows multiple stores to operate independently through a centralized system, with dedicated store management and role-based access."
+      },
+      "trip": {
+        "title": "AI-Powered Travel Application",
+        "description": "An intelligent travel planning application that helps users create personalized travel itineraries based on destination, preferences, and budget using AI-powered recommendations."
+      },
+      "books": {
+        "title": "MERN Stack Application",
+        "description": "A book platform developed with the MERN stack, featuring a responsive interface and modern full-stack application architecture."
+      },
+      "clearsky": {
+        "title": "Weather Application",
+        "description": "A modern weather application that integrates external weather data and presents it through a clean, responsive interface."
+      },
+      "zooki": {
+        "title": "Product Landing Page",
+        "description": "A modern product landing page designed to present product information and features through an engaging interface."
+      }
+    }
+  },
+
+  "contact": {
+    "title": "Let's Work",
+    "titleHighlight": "Together.",
+    "description": "Have a project in mind, a job opportunity, or just want to connect? I'd love to hear from you. Let's discuss how we can create something amazing together.",
+    "information": "Contact Information",
+    "heading": "Let's start a conversation.",
+    "intro": "I'm always interested in discussing new projects, creative ideas, and opportunities to be part of something meaningful.",
+    "connect": "Connect With Me",
+    "success": "Your message has been sent successfully!",
+    "info": {
+      "email": "Email Me",
+      "phone": "Call Me",
+      "location": "Location",
+      "locationValue": "Lahore, Pakistan",
+      "availability": "Availability",
+      "availabilityValue": "Open to Opportunities"
+    },
+    "form": {
+      "title": "Send Me a Message",
+      "description": "Fill out the form below and I'll get back to you.",
+      "name": "Your Name",
+      "namePlaceholder": "Enter your name",
+      "email": "Email Address",
+      "emailPlaceholder": "Enter your email",
+      "subject": "Subject",
+      "subjectPlaceholder": "What would you like to discuss?",
+      "message": "Your Message",
+      "messagePlaceholder": "Write your message here...",
+      "loading": "Loading...",
+      "send": "Send Message",
+      "privacy": "Your information will only be used to respond to your message."
+    },
+    "errors": {
+      "nameRequired": "Name is required.",
+      "nameLength": "Name must contain at least 3 characters.",
+      "emailRequired": "Email is required.",
+      "emailInvalid": "Please enter a valid email address.",
+      "subjectRequired": "Subject is required.",
+      "subjectLength": "Subject must contain at least 3 characters.",
+      "messageRequired": "Message is required.",
+      "messageLength": "Message must contain at least 10 characters.",
+      "sendFailed": "Failed to send message.",
+      "generic": "Something went wrong. Please try again."
+    }
+  },
+
+  "footer": {
+    "role": "Junior MERN Stack Developer",
+    "description": "Building modern, responsive, and scalable web applications with a passion for clean code, great user experiences, and innovative solutions.",
+    "available": "Open to Opportunities",
+    "quickLinks": "Quick Links",
+    "connect": "Let's Connect",
+    "connectDescription": "Have a project or opportunity in mind? Feel free to reach out. I'd love to hear from you.",
+    "getInTouch": "Get In Touch",
+    "rights": "All rights reserved.",
+    "builtWith": "Built with",
+    "backToTop": "Back to top",
+    "links": {
+      "home": "Home",
+      "about": "About",
+      "skills": "Skills",
+      "projects": "Projects",
+      "contact": "Contact"
+    }
+  },
+
+  "navbar": {
+    "logoAlt": "Noman Hassan logo",
+    "openMenu": "Open navigation menu"
+  },
+
+  "language": {
+    "select": "Select Language",
+    "available": "Available languages"
+  }
+}

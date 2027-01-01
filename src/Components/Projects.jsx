@@ -3,8 +3,10 @@ import { useInView } from "react-intersection-observer";
 import { FiArrowUpRight, FiCode } from "react-icons/fi";
 
 import { projects } from "../Data/projects";
+import { useTranslation } from "react-i18next";
 
 const Projects = () => {
+  const { t } = useTranslation();
   const [ref, inView] = useInView({
     triggerOnce: true,
     threshold: 0.08,
@@ -28,14 +30,12 @@ const Projects = () => {
           }`}
         >
           <h2 className="relative mt-5 text-4xl font-extrabold tracking-tight sm:text-5xl xl:text-6xl">
-            Featured{" "}
-            <span className="text-[#34B7A7] dark:text-[#5DC5B9]">Projects</span>
+            {t("projects.title")}{" "}
+            <span className="text-[#34B7A7] dark:text-[#5DC5B9]">{t("projects.titleHighlight")}</span>
           </h2>
 
           <p className="relative mt-5 max-w-2xl text-sm leading-7 text-gray-600 dark:text-gray-400 sm:text-base">
-            A selection of projects where I have transformed ideas into
-            functional, responsive, and user-focused web applications using
-            modern web technologies.
+            {t("projects.description")}
           </p>
         </div>
 
@@ -58,7 +58,7 @@ const Projects = () => {
               >
                 <img
                   src={project.image}
-                  alt={`${project.name} preview`}
+                  alt={t("projects.previewAlt", { name: project.name })}
                   loading="lazy"
                   className="h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
                 />
@@ -79,11 +79,11 @@ const Projects = () => {
                   {project.name}
                 </h3>
                 <h4 className="mt-2 text-sm font-semibold text-primary-dark dark:text-primary-light">
-                  {project.title}
+                  {t(`projects.items.${project.key}.title`, { defaultValue: project.title })}
                 </h4>
 
                 <p className="mt-5 text-sm leading-7 text-gray-600 dark:text-gray-400">
-                  {project.description}
+                  {t(`projects.items.${project.key}.description`, { defaultValue: project.description })}
                 </p>
 
                 <hr className="my-5 border-gray-300 dark:border-gray-600" />
@@ -92,7 +92,7 @@ const Projects = () => {
                   <FiCode className="text-[#34B7A7]" />
 
                   <h5 className="text-xs font-bold uppercase tracking-[2px] text-gray-500 dark:text-gray-400">
-                    Technologies Used
+                    {t("projects.technologiesUsed")}
                   </h5>
                 </div>
                 <div className="flex flex-wrap gap-2">
@@ -112,7 +112,7 @@ const Projects = () => {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-white bg-primary-dark hover:bg-slate-900 dark:hover:bg-white dark:hover:text-black px-4 py-2 rounded transition-all duration-300 hover:gap-3 "
                   >
-                    Explore Project
+                    {t("projects.explore")}
                     <FiArrowUpRight size={16} />
                   </a>
                 </div>
