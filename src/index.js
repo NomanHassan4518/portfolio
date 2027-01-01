@@ -6,6 +6,7 @@ import reportWebVitals from './reportWebVitals';
 import "@fontsource/poppins"; // Defaults to weight 400
 import "@fontsource/poppins/500.css";
 import "@fontsource/poppins/700.css";
+import "./i18n"
 
 
 const root = ReactDOM.createRoot(document.getElementById('root'));

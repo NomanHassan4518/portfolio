@@ -1,26 +1,32 @@
 export const navItem = [
+  { url: "home", key: "home" },
+  { url: "about", key: "about" },
+  { url: "resume", key: "resume" },
+  { url: "skills", key: "skills" },
+  { url: "project", key: "projects" },
+  { url: "contact", key: "contact" },
+];
+
+export const languages = [
   {
-    url: "home",
-    name: "Home",
+    code: "en",
+    label: "English",
+    native: "English",
+    flag: "🇬🇧",
+    countryCode: "US",
   },
   {
-    url: "about",
-    name: "About",
+    code: "ur",
+    label: "Urdu",
+    native: "اردو",
+    flag: "🇵🇰",
+    countryCode: "PK",
   },
   {
-    url: "resume",
-    name: "Resume",
-  },
-  {
-    url: "skills",
-    name: "Skills",
-  },
-  {
-    url: "project",
-    name: "Projects",
-  },
-  {
-    url: "contact",
-    name: "Contact",
+    code: "ar",
+    label: "Arabic",
+    native: "العربية",
+    flag: "🇸🇦",
+    countryCode: "SA",
   },
 ];

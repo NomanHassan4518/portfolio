@@ -1,8 +1,10 @@
 import { FaLinkedinIn, FaGithub } from "react-icons/fa";
 import { FiArrowUpRight } from "react-icons/fi";
 import myImage from "../Assets/Images/photo1.png";
+import { useTranslation } from "react-i18next";
 
 const Home = () => {
+  const { t } = useTranslation();
   return (
     <section
       id="home"
@@ -10,26 +12,22 @@ const Home = () => {
     >
       <div className="flex flex-col items-start justify-center">
         <span className="text-sm font-semibold tracking-[3px] text-primary-dark dark:text-primary-light mb-5">
-          MERN STACK DEVELOPMENT / FRONTEND / BACKEND
+          {t("hero.specialization")}
         </span>
 
         <h1 className="text-4xl xl:text-5xl 2xl:text-7xl font-bold leading-[1.15] tracking-tight text-gray-900 dark:text-white">
-          Hi, I'm
+          {t("hero.intro")} {" "}
           <span className="text-primary-dark dark:text-primary-light">
-            {" "}
-            Noman Hassan.
+            {t("hero.name")}
           </span>
           <br />
-          I build modern
+          {t("hero.heading")}
           <br />
-          web experiences.
+          {t("hero.headingHighlight")}
         </h1>
 
         <p className="text-base 2xl:text-lg text-[#555555] leading-relaxed mt-7 max-w-xl dark:text-gray-300">
-          I'm a passionate Junior MERN Stack Developer focused on building
-          responsive, user-friendly, and dynamic web applications. I turn ideas
-          into functional digital solutions using modern frontend and backend
-          technologies.
+          {t("hero.description")}
         </p>
 
         <div className="flex flex-wrap items-center gap-2 md:gap-4 mt-9">
@@ -40,7 +38,7 @@ const Home = () => {
             className="group flex items-center gap-3 md:px-6 px-2 py-3.5 rounded-xl bg-primary dark:bg-primary-dark text-white font-semibold shadow-md shadow-[#34B7A7]/20 hover:bg-[#26998C] hover:-translate-y-1 hover:shadow-lg transition-all duration-300"
           >
             <FaLinkedinIn size={20} />
-            <span>LinkedIn</span>
+            <span>{t("hero.linkedin")}</span>
             <FiArrowUpRight
               size={18}
               className="opacity-70 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"
@@ -54,7 +52,7 @@ const Home = () => {
             className="group flex items-center gap-3 md:px-6 px-2 py-3.5 rounded-xl border border-[#222222]/20 bg-white/50 dark:bg-white text-[#222222] font-semibold hover:bg-[#222222] dark:hover:bg-secondary-dark hover:text-white hover:-translate-y-1 hover:shadow-lg transition-all duration-300"
           >
             <FaGithub size={20} />
-            <span>GitHub</span>
+            <span>{t("hero.github")}</span>
             <FiArrowUpRight
               size={18}
               className="opacity-60 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"
@@ -95,7 +93,7 @@ const Home = () => {
 
               <img
                 src={myImage}
-                alt="Developer working at a laptop"
+                alt={t("hero.imageAlt")}
                 className="block h-full min-h-0 w-full object-cover object-center md:object-[center_35%] lg:object-cover"
                 loading="eager"
                 decoding="async"

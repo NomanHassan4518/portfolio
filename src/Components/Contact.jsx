@@ -10,8 +10,10 @@ import {
   FiBriefcase,
 } from "react-icons/fi";
 import { FaGithub, FaLinkedinIn } from "react-icons/fa";
+import { useTranslation } from "react-i18next";
 
 const Contact = () => {
+  const { t } = useTranslation();
   const [ref, inView] = useInView({
     triggerOnce: true,
     threshold: 0.1,
@@ -51,27 +53,27 @@ const Contact = () => {
     const newErrors = {};
 
     if (!formData.name.trim()) {
-      newErrors.name = "Name is required.";
+      newErrors.name = t("contact.errors.nameRequired");
     } else if (formData.name.trim().length < 3) {
-      newErrors.name = "Name must contain at least 3 characters.";
+      newErrors.name = t("contact.errors.nameLength");
     }
 
     if (!formData.email.trim()) {
-      newErrors.email = "Email is required.";
+      newErrors.email = t("contact.errors.emailRequired");
     } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim())) {
-      newErrors.email = "Please enter a valid email address.";
+      newErrors.email = t("contact.errors.emailInvalid");
     }
 
     if (!formData.subject.trim()) {
-      newErrors.subject = "Subject is required.";
+      newErrors.subject = t("contact.errors.subjectRequired");
     } else if (formData.subject.trim().length < 3) {
-      newErrors.subject = "Subject must contain at least 3 characters.";
+      newErrors.subject = t("contact.errors.subjectLength");
     }
 
     if (!formData.message.trim()) {
-      newErrors.message = "Message is required.";
+      newErrors.message = t("contact.errors.messageRequired");
     } else if (formData.message.trim().length < 10) {
-      newErrors.message = "Message must contain at least 10 characters.";
+      newErrors.message = t("contact.errors.messageLength");
     }
 
     setErrors(newErrors);
@@ -113,7 +115,10 @@ const Contact = () => {
           const backendErrors = {};
 
           data.errors.forEach((error) => {
-            backendErrors[error.field] = error.message;
+            const fieldKey = `contact.errors.${error.field}Required`;
+            backendErrors[error.field] = t(fieldKey, {
+              defaultValue: t("contact.errors.sendFailed"),
+            });
           });
 
           setErrors(backendErrors);
@@ -121,7 +126,7 @@ const Contact = () => {
           return;
         }
 
-        throw new Error(data.message || "Failed to send message.");
+        throw new Error(t("contact.errors.sendFailed"));
       }
 
       setStatus("success");
@@ -137,7 +142,7 @@ const Contact = () => {
     } catch (error) {
       setStatus("error");
       setServerError(
-        error.message || "Something went wrong. Please try again.",
+        error.message || t("contact.errors.generic"),
       );
     }
   };
@@ -145,26 +150,26 @@ const Contact = () => {
   const contactInfo = [
     {
       icon: <FiMail />,
-      title: "Email Me",
+      title: t("contact.info.email"),
       value: "malikhassanhu55@gmail.com",
       link: "mailto:malikhassanhu55@gmail.com",
     },
     {
       icon: <FiPhone />,
-      title: "Call Me",
+      title: t("contact.info.phone"),
       value: "+92 319 5586305",
       link: "tel:+923195586305",
     },
     {
       icon: <FiMapPin />,
-      title: "Location",
-      value: "Lahore, Pakistan",
+      title: t("contact.info.location"),
+      value: t("contact.info.locationValue"),
       link: null,
     },
     {
       icon: <FiBriefcase />,
-      title: "Availability",
-      value: "Open to Opportunities",
+      title: t("contact.info.availability"),
+      value: t("contact.info.availabilityValue"),
       link: null,
     },
   ];
@@ -216,16 +221,14 @@ const Contact = () => {
           }`}
         >
           <h2 className="mt-5 text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
-            Let's Work{" "}
+            {t("contact.title")}{" "}
             <span className="text-primary-dark dark:text-primary-light">
-              Together.
+              {t("contact.titleHighlight")}
             </span>
           </h2>
 
           <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-gray-600 dark:text-gray-400 sm:text-base">
-            Have a project in mind, a job opportunity, or just want to connect?
-            I'd love to hear from you. Let's discuss how we can create something
-            amazing together.
+            {t("contact.description")}
           </p>
         </div>
 
@@ -242,19 +245,17 @@ const Contact = () => {
           >
             <div>
               <span className="text-xs font-bold uppercase tracking-[2px] text-primary-dark dark:text-primary-light">
-                Contact Information
+                {t("contact.information")}
               </span>
 
               <h3 className="mt-5 text-3xl font-extrabold leading-tight sm:text-4xl">
-                Let's start a conversation.
+                {t("contact.heading")}
               </h3>
 
               <p className="mt-5 text-sm leading-7 text-gray-600 dark:text-gray-400">
-                I'm always interested in discussing new projects, creative
-                ideas, and opportunities to be part of something meaningful.
+                {t("contact.intro")}
               </p>
 
-              {/* Contact Details */}
               <div className="mt-9 space-y-5">
                 {contactInfo.map((item) => (
                   <div key={item.title} className="flex items-center gap-4">
@@ -270,6 +271,7 @@ const Contact = () => {
                       {item.link ? (
                         <a
                           href={item.link}
+                          dir={item.title === t("contact.info.phone") ? "ltr" : "auto"}
                           className="mt-1 block break-all text-sm font-semibold text-gray-800 transition-colors hover:text-primary-dark dark:text-gray-200 dark:hover:text-primary-light"
                         >
                           {item.value}
@@ -285,10 +287,9 @@ const Contact = () => {
               </div>
             </div>
 
-            {/* Social Links */}
             <div className="mt-5 border-t border-gray-200 pt-7 dark:border-white/10">
               <p className="mb-5 text-xs font-bold uppercase tracking-[2px] text-gray-500 dark:text-gray-400">
-                Connect With Me
+                {t("contact.connect")}
               </p>
 
               <div className="flex flex-wrap gap-3">
@@ -308,7 +309,6 @@ const Contact = () => {
             </div>
           </div>
 
-          {/* Right Side - Contact Form */}
           <div
             className={`rounded-r-lg border border-gray-200/80 bg-white p-7 shadow-sm transition-all duration-700 dark:border-white/10 dark:bg-[#171717] sm:p-9 ${
               inView ? "translate-x-0 opacity-100" : "translate-x-8 opacity-0"
@@ -316,29 +316,28 @@ const Contact = () => {
             style={{ transitionDelay: "150ms" }}
           >
             <div className="mb-8">
-              <h3 className="text-2xl font-extrabold">Send Me a Message</h3>
+              <h3 className="text-2xl font-extrabold">{t("contact.form.title")}</h3>
 
               <p className="mt-2 text-sm text-gray-500 dark:text-gray-400">
-                Fill out the form below and I'll get back to you.
+                {t("contact.form.description")}
               </p>
             </div>
 
             <form onSubmit={handleSubmit} className="space-y-5" noValidate>
-              {/* Name & Email */}
               <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
                 <div>
                   <label
                     htmlFor="name"
                     className="mb-2 block text-sm font-semibold text-gray-700 dark:text-gray-300"
                   >
-                    Your Name <span className="text-primary">*</span>
+                    {t("contact.form.name")} <span className="text-primary">*</span>
                   </label>
 
                   <input
                     type="text"
                     id="name"
                     name="name"
-                    placeholder="Enter your name"
+                    placeholder={t("contact.form.namePlaceholder")}
                     value={formData.name}
                     onChange={handleChange}
                     aria-invalid={!!errors.name}
@@ -356,14 +355,14 @@ const Contact = () => {
                     htmlFor="email"
                     className="mb-2 block text-sm font-semibold text-gray-700 dark:text-gray-300"
                   >
-                    Email Address <span className="text-primary">*</span>
+                    {t("contact.form.email")} <span className="text-primary">*</span>
                   </label>
 
                   <input
                     type="email"
                     id="email"
                     name="email"
-                    placeholder="Enter your email"
+                    placeholder={t("contact.form.emailPlaceholder")}
                     value={formData.email}
                     onChange={handleChange}
                     aria-invalid={!!errors.email}
@@ -377,20 +376,19 @@ const Contact = () => {
                 </div>
               </div>
 
-              {/* Subject */}
               <div>
                 <label
                   htmlFor="subject"
                   className="mb-2 block text-sm font-semibold text-gray-700 dark:text-gray-300"
                 >
-                  Subject <span className="text-primary">*</span>
+                  {t("contact.form.subject")} <span className="text-primary">*</span>
                 </label>
 
                 <input
                   type="text"
                   id="subject"
                   name="subject"
-                  placeholder="What would you like to discuss?"
+                  placeholder={t("contact.form.subjectPlaceholder")}
                   value={formData.subject}
                   onChange={handleChange}
                   aria-invalid={!!errors.subject}
@@ -405,20 +403,19 @@ const Contact = () => {
                 </div>
               </div>
 
-              {/* Message */}
               <div>
                 <label
                   htmlFor="message"
                   className="mb-2 block text-sm font-semibold text-gray-700 dark:text-gray-300"
                 >
-                  Your Message <span className="text-primary">*</span>
+                  {t("contact.form.message")} <span className="text-primary">*</span>
                 </label>
 
                 <textarea
                   id="message"
                   name="message"
                   rows="6"
-                  placeholder="Write your message here..."
+                  placeholder={t("contact.form.messagePlaceholder")}
                   value={formData.message}
                   onChange={handleChange}
                   aria-invalid={!!errors.message}
@@ -440,7 +437,7 @@ const Contact = () => {
                   className="flex items-center gap-2 rounded-lg border border-green-500/20 bg-green-500/10 p-3 text-sm text-green-600 dark:text-green-400"
                 >
                   <FiCheckCircle size={18} />
-                  Your message has been sent successfully!
+                  {t("contact.success")}
                 </div>
               )}
 
@@ -460,7 +457,7 @@ const Contact = () => {
                 disabled={status === "loading"}
                 className="group inline-flex w-full items-center justify-center gap-3 rounded-lg bg-primary-dark px-6 py-4 text-sm font-bold uppercase tracking-wider text-white shadow-lg shadow-primary/10 transition-all duration-300 hover:gap-5 hover:bg-primary disabled:cursor-not-allowed disabled:opacity-60 dark:bg-primary dark:text-gray-950 dark:hover:bg-primary-light"
               >
-                {status === "loading" ? "Loading..." : "Send Message"}
+                {status === "loading" ? t("contact.form.loading") : t("contact.form.send")}
 
                 {status === "loading" ? (
                   <svg
@@ -489,7 +486,7 @@ const Contact = () => {
               </button>
 
               <p className="text-center text-xs text-gray-500 dark:text-gray-500">
-                Your information will only be used to respond to your message.
+                {t("contact.form.privacy")}
               </p>
             </form>
           </div>

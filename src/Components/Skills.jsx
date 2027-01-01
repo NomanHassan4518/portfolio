@@ -1,10 +1,12 @@
 import React, { useState } from "react";
 import { useInView } from "react-intersection-observer";
 import { coreSkills, categories, techStackBadges } from "../Data/skills";
+import { useTranslation } from "react-i18next";
 
 
 const Skills = () => {
-  const [activeCategory, setActiveCategory] = useState("All");
+  const { t } = useTranslation();
+  const [activeCategory, setActiveCategory] = useState("all");
 
   const [ref, inView] = useInView({
     triggerOnce: true,
@@ -12,9 +14,9 @@ const Skills = () => {
   });
 
   const filteredSkills =
-    activeCategory === "All"
+    activeCategory === "all"
       ? coreSkills
-      : coreSkills.filter((skill) => skill.category === activeCategory);
+      : coreSkills.filter((skill) => skill.categoryKey === activeCategory);
 
   return (
     <section
@@ -35,15 +37,13 @@ const Skills = () => {
           </p> */}
 
           <h2 className="relative mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl xl:text-6xl">
-            My{" "}
-            <span className="text-[#34B7A7] dark:text-[#5DC5B9]">Skills</span>{" "}
-            &amp; Stack
+            {t("skills.title")}{" "}
+            <span className="text-[#34B7A7] dark:text-[#5DC5B9]">{t("skills.highlight")}</span>{" "}
+            {t("skills.subtitle")}
           </h2>
 
           <p className="relative mx-auto mt-4 max-w-2xl text-base leading-7 text-gray-600 dark:text-gray-400 sm:text-lg">
-            Building end-to-end full-stack web applications with the MERN
-            ecosystem, focusing on clean architecture, responsive UI, and secure
-            APIs.
+            {t("skills.description")}
           </p>
         </div>
 
@@ -67,7 +67,7 @@ const Skills = () => {
                     : "border border-black/10 bg-white/80 text-gray-700 hover:border-[#34B7A7]/40 hover:text-[#34B7A7] dark:border-white/10 dark:bg-[#1B1B1B] dark:text-gray-300 dark:hover:border-[#5DC5B9]/40 dark:hover:text-[#5DC5B9]"
                 }`}
               >
-                {category}
+                {t(`skills.categories.${category}`)}
               </button>
             );
           })}
@@ -89,16 +89,16 @@ const Skills = () => {
                   </div>
 
                   <span className="rounded-full bg-[#E9E8E6]/70 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-gray-600 dark:bg-white/5 dark:text-gray-400">
-                    {skill.category}
+                    {t(`skills.categories.${skill.categoryKey}`)}
                   </span>
                 </div>
 
                 <h3 className="text-xl font-bold text-[#222222] transition-colors group-hover:text-[#34B7A7] dark:text-white dark:group-hover:text-[#5DC5B9]">
-                  {skill.name}
+                  {t(`skills.skills.${skill.key}.name`, { defaultValue: skill.name })}
                 </h3>
 
                 <p className="mt-2.5 text-sm leading-relaxed text-gray-600 dark:text-gray-400">
-                  {skill.description}
+                  {t(`skills.skills.${skill.key}.description`, { defaultValue: skill.description })}
                 </p>
               </div>
 
@@ -123,11 +123,11 @@ const Skills = () => {
         >
           <div className="mb-8 text-center">
             <h3 className="text-lg font-bold uppercase tracking-widest text-gray-800 dark:text-gray-200">
-              Technologies &amp; Tools I Work With
+              {t("skills.techStack.title")}
             </h3>
 
             <p className="mt-2 text-sm text-gray-500 dark:text-gray-400">
-              Tools and technologies I use to build modern web applications.
+              {t("skills.techStack.description")}
             </p>
           </div>
 
@@ -143,7 +143,7 @@ const Skills = () => {
                 </span>
 
                 <span className="md:text-sm text-xs font-semibold text-gray-700 dark:text-gray-300">
-                  {tech.name}
+                  {t(`skills.techStack.items.${tech.key}`, { defaultValue: tech.name })}
                 </span>
               </div>
             ))}
