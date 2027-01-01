@@ -8,9 +8,6 @@ const Resume = () => {
       id="resume"
       className="relative overflow-hidden bg-secondary px-6 py-24 transition-colors duration-300 dark:bg-black sm:px-10 lg:px-16 xl:px-24"
     >
-      <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-primary/10 blur-3xl" />
-      <div className="pointer-events-none absolute -right-32 bottom-20 h-72 w-72 rounded-full bg-primary/10 blur-3xl" />
-
       <div className="relative z-10">
         <div className="mb-16">
           <h2 className="text-4xl font-bold tracking-tight text-primary-dark dark:text-primary-light  sm:text-5xl xl:text-6xl">

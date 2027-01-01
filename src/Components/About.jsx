@@ -9,9 +9,6 @@ const About = () => {
       id="about"
       className="relative overflow-hidden bg-secondary-light px-6 py-24 transition-colors duration-300 dark:bg-[#141414] sm:px-10 lg:px-16 xl:px-24 dark:border-y dark:border-gray-800"
     >
-      <div className="pointer-events-none absolute -right-32 top-20 h-72 w-72 rounded-full bg-primary/10 blur-3xl" />
-      <div className="pointer-events-none absolute -left-32 bottom-10 h-72 w-72 rounded-full bg-primary/10 blur-3xl" />
-
       <div className="relative z-10">
         <div className="mb-16 text-center w-full flex flex-col items-center justify-center">
           <h2 className="text-4xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-5xl xl:text-7xl">

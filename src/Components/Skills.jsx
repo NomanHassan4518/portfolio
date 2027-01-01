@@ -2,7 +2,6 @@ import React, { useState } from "react";
 import { useInView } from "react-intersection-observer";
 import { coreSkills, categories, techStackBadges } from "../Data/skills";
 
-
 const Skills = () => {
   const [activeCategory, setActiveCategory] = useState("All");
 
@@ -21,9 +20,6 @@ const Skills = () => {
       id="skills"
       className="relative w-full overflow-hidden bg-secondary-light px-5 py-20 text-[#222222] transition-colors duration-300 dark:bg-[#141414] dark:text-white sm:px-10 lg:px-16 xl:px-24 lg:py-28"
     >
-      <div className="pointer-events-none absolute -right-24 top-24 h-80 w-80 rounded-full bg-[#34B7A7]/10 blur-3xl" />
-      <div className="pointer-events-none absolute -left-24 bottom-24 h-80 w-80 rounded-full bg-[#34B7A7]/10 blur-3xl" />
-
       <div className="relative" ref={ref}>
         <div
           className={`relative mb-12 text-center transition-all duration-700 ${

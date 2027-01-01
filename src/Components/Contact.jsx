@@ -203,13 +203,7 @@ const Contact = () => {
       id="contact"
       className="relative overflow-hidden bg-secondary-light px-5 py-20 text-gray-900 transition-colors duration-300 dark:bg-[#141414] dark:text-white sm:px-10 lg:px-16 xl:px-24 lg:py-28"
     >
-      {/* Background Decorations */}
-      <div className="pointer-events-none absolute -right-40 top-20 h-96 w-96 rounded-full bg-primary/10 blur-[100px]" />
-
-      <div className="pointer-events-none absolute -left-40 bottom-20 h-96 w-96 rounded-full bg-primary/10 blur-[100px]" />
-
       <div className="relative">
-        {/* Section Heading */}
         <div
           className={`mb-16 text-center transition-all duration-700 ${
             inView ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
@@ -229,12 +223,10 @@ const Contact = () => {
           </p>
         </div>
 
-        {/* Contact Content */}
         <div
           ref={ref}
           className="grid grid-cols-1 items-stretch lg:grid-cols-[0.85fr_1.15fr]"
         >
-          {/* Left Side */}
           <div
             className={`flex flex-col justify-between rounded-l-lg border border-gray-200/80 bg-white p-7 shadow-sm transition-all duration-700 dark:border-white/10 dark:bg-[#171717] sm:p-9 ${
               inView ? "translate-x-0 opacity-100" : "-translate-x-8 opacity-0"
@@ -254,7 +246,6 @@ const Contact = () => {
                 ideas, and opportunities to be part of something meaningful.
               </p>
 
-              {/* Contact Details */}
               <div className="mt-9 space-y-5">
                 {contactInfo.map((item) => (
                   <div key={item.title} className="flex items-center gap-4">
@@ -285,7 +276,6 @@ const Contact = () => {
               </div>
             </div>
 
-            {/* Social Links */}
             <div className="mt-5 border-t border-gray-200 pt-7 dark:border-white/10">
               <p className="mb-5 text-xs font-bold uppercase tracking-[2px] text-gray-500 dark:text-gray-400">
                 Connect With Me
@@ -308,7 +298,6 @@ const Contact = () => {
             </div>
           </div>
 
-          {/* Right Side - Contact Form */}
           <div
             className={`rounded-r-lg border border-gray-200/80 bg-white p-7 shadow-sm transition-all duration-700 dark:border-white/10 dark:bg-[#171717] sm:p-9 ${
               inView ? "translate-x-0 opacity-100" : "translate-x-8 opacity-0"
@@ -324,7 +313,6 @@ const Contact = () => {
             </div>
 
             <form onSubmit={handleSubmit} className="space-y-5" noValidate>
-              {/* Name & Email */}
               <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
                 <div>
                   <label
@@ -377,7 +365,6 @@ const Contact = () => {
                 </div>
               </div>
 
-              {/* Subject */}
               <div>
                 <label
                   htmlFor="subject"
@@ -405,7 +392,6 @@ const Contact = () => {
                 </div>
               </div>
 
-              {/* Message */}
               <div>
                 <label
                   htmlFor="message"
@@ -433,7 +419,6 @@ const Contact = () => {
                 </div>
               </div>
 
-              {/* Status Messages */}
               {status === "success" && (
                 <div
                   role="status"
@@ -454,7 +439,6 @@ const Contact = () => {
                 </div>
               )}
 
-              {/* Submit Button */}
               <button
                 type="submit"
                 disabled={status === "loading"}

@@ -65,7 +65,7 @@ const Navbar = () => {
   const [isDark, setIsDark] = useState(() => {
     const savedTheme = localStorage.getItem("theme");
     if (savedTheme) {
-      return savedTheme === "dark";
+      return savedTheme === "light";
     }
     return window.matchMedia("(prefers-color-scheme: dark)").matches;
   });
@@ -105,7 +105,7 @@ const Navbar = () => {
       className="
          sticky top-0 left-0 z-50 w-full
          h-[76px] bg-secondary dark:bg-black transition-all duration-300
-         border-b border-black/5
+         border-b border-gray-600
          shadow-lg dark:shadow-white/5"
     >
       <div
